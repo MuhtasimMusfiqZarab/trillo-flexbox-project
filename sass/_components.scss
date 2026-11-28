@@ -444,8 +444,8 @@
     //Newer Browsers --masks (a mask defines an area where we can look through an element & see whats behind the element)
     background-color: var(--color-primary);
     //look through the icon to see the background color (the rest will be coverd)
-    -webkit-mask-image: url(../img/chevron-thin-right.svg);
-    mask-image: url(../img/chevron-thin-right.svg); // for compability issue
+    -webkit-mask-image: url(/img/chevron-thin-right.svg);
+    mask-image: url(/img/chevron-thin-right.svg); // for compability issue
     -webkit-mask-size: cover; // behaves as backgroung size (icon covers the entire element)
     mask-size: cover; // compability issue (icon is larger than the icon size thus we need this)
   }
